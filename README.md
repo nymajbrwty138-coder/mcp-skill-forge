@@ -1,30 +1,33 @@
 # MCP Skill Forge
 
-**Turn any tool documentation or API into production-ready MCP (Model Context Protocol) skills.**
+**Turn any tool documentation or API into production-ready MCP skills.**
 
-This project helps you create clean, verified, and reusable skills that AI agents can actually use.
+This project helps you create clean, structured, and reusable skills that AI agents can actually use through the Model Context Protocol.
 
-## What is this?
-MCP Skill Forge focuses on converting messy documentation, API references, or tool descriptions into structured, high-quality skills that work well with agent frameworks supporting the Model Context Protocol.
+---
 
-## Goals
-- Generate consistent skill definitions
-- Keep skills minimal and standard-library friendly when possible
+## Goal
+
+- Convert messy documentation into clean skill definitions
+- Keep skills minimal and easy to maintain
 - Provide clear input/output schemas
 - Make skills easy to test and version
 
-## Project Structure
-```
-mcp-skill-forge/
-├── skills/           # Generated / curated skills
-├── templates/        # Skill templates
-├── validators/       # Schema and quality checks
-├── examples/         # Example skills
-└── docs/             # Guides
-```
+---
+
+## Related Projects
+
+- **[awesome-mcp-skills](https://github.com/nymajbrwty138-coder/awesome-mcp-skills)** → Ready-to-use skills (including a working Simple Memory skill)
+- **[skillsmith](https://github.com/nymajbrwty138-coder/skillsmith)** → Documentation → Skill compiler concept
+
+---
 
 ## Status
-Active development. Core scaffolding is being built.
+
+Early stage. Core ideas and structure are being developed.
+
+---
 
 ## License
+
 MIT
